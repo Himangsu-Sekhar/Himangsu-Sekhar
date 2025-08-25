@@ -63,6 +63,4 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/Himangsu-Sekhar/Himangsu-Sekhar/output/snake.svg" alt="Snake animation" />
-
 ###
